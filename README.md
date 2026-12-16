@@ -6,7 +6,7 @@
 ![License: MIT OR Apache-2.0](https://img.shields.io/crates/l/datatest-stable.svg?)
 [![crates.io](https://img.shields.io/crates/v/datatest-stable.svg?logo=rust)](https://crates.io/crates/datatest-stable)
 [![docs.rs](https://img.shields.io/docsrs/datatest-stable.svg?logo=docs.rs)](https://docs.rs/datatest-stable)
-[![Rust: ^1.72.0](https://img.shields.io/badge/rust-^1.72.0-93450a.svg?logo=rust)](https://doc.rust-lang.org/cargo/reference/manifest.html#the-rust-version-field)
+[![Rust: ^1.72.0](https://img.shields.io/badge/rust-%5E1.72.0-93450a.svg?logo=rust)](https://doc.rust-lang.org/cargo/reference/manifest.html#the-rust-version-field)
 <!-- cargo-sync-rdme ]] -->
 <!-- cargo-sync-rdme rustdoc [[ -->
 `datatest-stable` is a test harness intended to write *file-driven* or *data-driven* tests,
@@ -56,6 +56,7 @@ datatest_stable::harness! {
   * `fn(&P, Vec<u8>) -> datatest_stable::Result<()>` where `P` is `Path` or `Utf8Path`. If the
     extra `Vec<u8>` parameter is specified, the contents of the file will be loaded and passed
     in as a `Vec<u8>` (erroring out if that failed).
+
 * `root` - The path to the root directory where the input files (fixtures)
   live. Relative paths are resolved relative to the crate root (the directory where the crate’s
   `Cargo.toml` is located).
@@ -243,10 +244,10 @@ version update; at any time, Rust versions from at least the last 6 months are s
 * [Data-driven testing](https://en.wikipedia.org/wiki/Data-driven_testing)
 
 [camino::Utf8Path]: https://docs.rs/camino/1.2.2/camino/struct.Utf8Path.html "struct camino::Utf8Path"
-[`camino`]: https://docs.rs/camino/1.2.2/camino/index.html "module camino"
+[`camino`]: https://docs.rs/camino/1.2.2/camino/index.html "mod camino"
 [std::fmt::Display]: https://doc.rust-lang.org/nightly/core/fmt/trait.Display.html "trait core::fmt::Display"
 [camino::Utf8PathBuf]: https://docs.rs/camino/1.2.2/camino/struct.Utf8PathBuf.html "struct camino::Utf8PathBuf"
-[`fancy_regex`]: https://docs.rs/fancy-regex/0.14.0/fancy_regex/index.html "module fancy_regex"
+[`fancy_regex`]: https://docs.rs/fancy-regex/0.14.0/fancy_regex/index.html "mod fancy_regex"
 [`include_dir!`]: https://docs.rs/include_dir_macros/0.7.4/include_dir_macros/macro.include_dir.html "macro include_dir_macros::include_dir"
 [include_dir::Dir]: https://docs.rs/include_dir/0.7.4/include_dir/dir/struct.Dir.html "struct include_dir::dir::Dir"
 <!-- cargo-sync-rdme ]] -->
