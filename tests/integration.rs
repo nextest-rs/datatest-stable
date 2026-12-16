@@ -57,6 +57,50 @@ fn run_example() {
 }
 
 #[test]
+fn failing_test_exits_nonzero_cargo_test() {
+    assert_failing_run(
+        &["test", "--test=always_fails", "--color=never"],
+        "test result: FAILED. 0 passed; 1 failed;",
+    );
+}
+
+#[test]
+fn failing_test_exits_nonzero_nextest() {
+    assert_failing_run(
+        &["nextest", "run", "--test=always_fails", "--color=never"],
+        "1 test run: 0 passed, 1 failed, 0 skipped",
+    );
+}
+
+fn assert_failing_run(cargo_args: &[&str], expected_summary: &str) {
+    let output = std::process::Command::new(cargo_bin())
+        .args(cargo_args)
+        .output()
+        .expect("cargo was spawned");
+
+    let stdout = std::str::from_utf8(&output.stdout).expect("cargo stdout should be utf-8");
+    let stderr = std::str::from_utf8(&output.stderr).expect("cargo stderr should be utf-8");
+
+    // Checking the summary line makes sure that the harness actually built and
+    // ran. With cargo test the summary is printed to stdout, and with
+    // nextest it's printed to stderr, so check both.
+    assert!(
+        stdout.contains(expected_summary) || stderr.contains(expected_summary),
+        "Expected to find substring\n  {expected_summary}\nin stdout or stderr of \
+         `cargo {}`\nstdout:\n  {stdout}\nstderr:\n  {stderr}",
+        cargo_args.join(" "),
+    );
+
+    assert!(
+        !output.status.success(),
+        "`cargo {}` exited with a nonzero code (exit status: {}, stdout: {stdout}, \
+         stderr: {stderr})",
+        cargo_args.join(" "),
+        output.status,
+    );
+}
+
+#[test]
 fn ui() {
     let t = trybuild::TestCases::new();
     t.compile_fail("tests/compile-fail/*.rs");

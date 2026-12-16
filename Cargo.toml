@@ -47,6 +47,11 @@ name = "example"
 harness = false
 
 [[test]]
+name = "always_fails"
+harness = false
+test = false
+
+[[test]]
 name = "integration"
 harness = true
 
