@@ -8,7 +8,7 @@
 #[macro_export]
 macro_rules! harness {
     ( $( { $($args:tt)* } ),+ $(,)* ) => {
-        fn main() -> $crate::Result<()> {
+        fn main() -> ::std::process::ExitCode {
             let mut requirements = Vec::new();
             use $crate::data_source_kinds::*;
             use $crate::test_kinds::*;
@@ -17,8 +17,7 @@ macro_rules! harness {
                 $crate::harness_collect!(@gather_test requirements, { $($args)*, } => { });
             )+
 
-            $crate::runner(&requirements);
-            Ok(())
+            $crate::runner(&requirements)
         }
     };
     ( $( $name:path, $root:expr, $pattern:expr ),+ $(,)* ) => {
