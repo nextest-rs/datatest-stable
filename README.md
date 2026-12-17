@@ -6,7 +6,7 @@
 ![License: MIT OR Apache-2.0](https://img.shields.io/crates/l/datatest-stable.svg?)
 [![crates.io](https://img.shields.io/crates/v/datatest-stable.svg?logo=rust)](https://crates.io/crates/datatest-stable)
 [![docs.rs](https://img.shields.io/docsrs/datatest-stable.svg?logo=docs.rs)](https://docs.rs/datatest-stable)
-[![Rust: ^1.72.0](https://img.shields.io/badge/rust-%5E1.72.0-93450a.svg?logo=rust)](https://doc.rust-lang.org/cargo/reference/manifest.html#the-rust-version-field)
+[![Rust: ^1.85.0](https://img.shields.io/badge/rust-%5E1.85.0-93450a.svg?logo=rust)](https://doc.rust-lang.org/cargo/reference/manifest.html#the-rust-version-field)
 <!-- cargo-sync-rdme ]] -->
 <!-- cargo-sync-rdme rustdoc [[ -->
 `datatest-stable` is a test harness intended to write *file-driven* or *data-driven* tests,
@@ -234,7 +234,7 @@ case.
 
 ## Minimum supported Rust version (MSRV)
 
-The minimum supported Rust version is **Rust 1.72**. MSRV bumps may be accompanied by a minor
+The minimum supported Rust version is **Rust 1.85**. MSRV bumps may be accompanied by a minor
 version update; at any time, Rust versions from at least the last 6 months are supported.
 
 ## See also
