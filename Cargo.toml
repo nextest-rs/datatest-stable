@@ -9,7 +9,7 @@ readme = "README.md"
 edition = "2021"
 categories = ["development-tools::testing"]
 keywords = ["datatest", "data-driven-tests", "test-harness"]
-rust-version = "1.72"
+rust-version = "1.85"
 
 [badges]
 maintenance = { status = "passively-maintained" }
