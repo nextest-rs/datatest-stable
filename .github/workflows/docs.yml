@@ -13,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - uses: dtolnay/rust-toolchain@29eef336d9b2848a0b548edc03f92a220660cdb8 # stable
-      - uses: taiki-e/install-action@e56971e11d31d5f496eaec801e6e6fe3a9b0cc03 # just
+      - uses: taiki-e/install-action@739d34cbb7484f0171edcdac457bbdc6f9c8476c # just
       - name: Build rustdoc
         run: just rustdoc
       - name: Organize
