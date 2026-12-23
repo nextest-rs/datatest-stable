@@ -3,6 +3,8 @@
 <!-- next-header -->
 ## Unreleased - ReleaseDate
 
+## [0.3.4] - 2026-12-23
+
 ### Changed
 
 - MSRV updated to Rust 1.85.
@@ -177,6 +179,7 @@ There are no functional changes in this release.
 (Version 0.1.0 was yanked because of a metadata issue.)
 
 <!-- next-url -->
+[0.3.4]: https://github.com/nextest-rs/datatest-stable/releases/tag/datatest-stable-0.3.4
 [0.3.3]: https://github.com/nextest-rs/datatest-stable/releases/tag/datatest-stable-0.3.3
 [0.3.2]: https://github.com/nextest-rs/datatest-stable/releases/tag/datatest-stable-0.3.2
 [0.3.1]: https://github.com/nextest-rs/datatest-stable/releases/tag/datatest-stable-0.3.1
