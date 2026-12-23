@@ -41,7 +41,7 @@
 //! * `test` - The test function to be executed on each matching input. This function can be one
 //!   of:
 //!   * `fn(&Path) -> datatest_stable::Result<()>`
-//!   * `fn(&Utf8Path) -> datatest_stable::Result<()>` ([`Utf8Path`](camino::Utf8Path) is part of the
+//!   * `fn(&Utf8Path) -> datatest_stable::Result<()>` ([`Utf8Path`] is part of the
 //!      [`camino`] library, and is re-exported here for convenience.)
 //!   * `fn(&P, String) -> datatest_stable::Result<()>` where `P` is `Path` or `Utf8Path`. If the
 //!     extra `String` parameter is specified, the contents of the file will be loaded and passed in

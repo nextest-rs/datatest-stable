@@ -1,5 +1,13 @@
 # Changelog
 
+<!-- next-header -->
+## Unreleased - ReleaseDate
+
+### Changed
+
+- MSRV updated to Rust 1.85.
+- Internal dependency update: `walkdir` updated to version 3. Thanks [@PaulDance](https://github.com/PaulDance) for your first contribution!
+
 ## [0.3.3] - 2025-09-29
 
 ### Fixed
@@ -168,6 +176,7 @@ There are no functional changes in this release.
 
 (Version 0.1.0 was yanked because of a metadata issue.)
 
+<!-- next-url -->
 [0.3.3]: https://github.com/nextest-rs/datatest-stable/releases/tag/datatest-stable-0.3.3
 [0.3.2]: https://github.com/nextest-rs/datatest-stable/releases/tag/datatest-stable-0.3.2
 [0.3.1]: https://github.com/nextest-rs/datatest-stable/releases/tag/datatest-stable-0.3.1

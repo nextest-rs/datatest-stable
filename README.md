@@ -48,7 +48,7 @@ datatest_stable::harness! {
   of:
   
   * `fn(&Path) -> datatest_stable::Result<()>`
-  * `fn(&Utf8Path) -> datatest_stable::Result<()>` ([`Utf8Path`][camino::Utf8Path] is part of the
+  * `fn(&Utf8Path) -> datatest_stable::Result<()>` ([`Utf8Path`] is part of the
     [`camino`] library, and is re-exported here for convenience.)
   * `fn(&P, String) -> datatest_stable::Result<()>` where `P` is `Path` or `Utf8Path`. If the
     extra `String` parameter is specified, the contents of the file will be loaded and passed in
@@ -243,7 +243,7 @@ version update; at any time, Rust versions from at least the last 6 months are s
   more features but targeting nightly Rust.
 * [Data-driven testing](https://en.wikipedia.org/wiki/Data-driven_testing)
 
-[camino::Utf8Path]: https://docs.rs/camino/1.2.2/camino/struct.Utf8Path.html "struct camino::Utf8Path"
+[`Utf8Path`]: https://docs.rs/camino/1.2.2/camino/struct.Utf8Path.html "struct camino::Utf8Path"
 [`camino`]: https://docs.rs/camino/1.2.2/camino/index.html "mod camino"
 [std::fmt::Display]: https://doc.rust-lang.org/stable/core/fmt/trait.Display.html "trait core::fmt::Display"
 [camino::Utf8PathBuf]: https://docs.rs/camino/1.2.2/camino/struct.Utf8PathBuf.html "struct camino::Utf8PathBuf"
