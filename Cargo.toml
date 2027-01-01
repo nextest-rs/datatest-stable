@@ -44,7 +44,7 @@ libtest-mimic = "0.8.2"
 walkdir = "3.1.1"
 
 [dev-dependencies]
-trybuild = "1.0.111"
+trybuild = "1.0.128"
 
 [target.'cfg(unix)'.dev-dependencies]
 camino-tempfile = "1.1.1"
